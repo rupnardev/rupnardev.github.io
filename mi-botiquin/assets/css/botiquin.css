@@ -180,6 +180,15 @@ section { padding: 56px 0; }
 .doc .card p:last-child { margin-bottom: 0; }
 .back { display: inline-flex; align-items: center; gap: 6px; min-height: 48px; font-weight: 700; text-decoration: none; margin-bottom: 16px; }
 
+/* Apoyo (donaciones), como en la web de Rupnar IPTV */
+.support { text-align: center; padding: 40px 24px; }
+.support h2 { margin: 0 0 12px; font-size: clamp(1.6rem, 3.4vw, 2.1rem); }
+.support p { color: var(--text-2); margin: 0 auto 20px; max-width: 34em; }
+.support small { display: block; margin-top: 16px; color: var(--text-2); font-size: .9rem; }
+.btn-coffee { background: #ffdd00; color: #1b1b1b !important; }
+.btn-coffee svg { width: 24px; height: 24px; flex: none; }
+.btn-coffee:hover { box-shadow: 0 10px 30px rgba(255, 221, 0, .3); }
+
 /* Pie */
 .site-footer { border-top: 1px solid var(--border); padding: 32px 0 44px; color: var(--text-2); font-size: 1rem; }
 .site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px 32px; }
