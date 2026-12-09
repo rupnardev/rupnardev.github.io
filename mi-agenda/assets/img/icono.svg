@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" width="72" height="72">
+  <!-- Icono de Mi Agenda: hoja crema con 3 × 3 puntos; el central es «hoy». -->
+  <rect x="18" y="18" width="72" height="72" rx="16" fill="#B5532E"/>
+  <rect x="28" y="26" width="52" height="56" rx="7" fill="#FFFDF8"/>
+  <g fill="#D9CDBE">
+    <circle cx="40" cy="44" r="3.4"/><circle cx="54" cy="44" r="3.4"/><circle cx="68" cy="44" r="3.4"/>
+    <circle cx="40" cy="56" r="3.4"/><circle cx="68" cy="56" r="3.4"/>
+    <circle cx="40" cy="68" r="3.4"/><circle cx="54" cy="68" r="3.4"/><circle cx="68" cy="68" r="3.4"/>
+  </g>
+  <circle cx="54" cy="56" r="5" fill="#2B2420"/>
+</svg>

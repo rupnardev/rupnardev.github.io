@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi Agenda — Tu calendario, solo en tu móvil</title>
+  <meta name="description" content="Mi Agenda es un calendario gratuito para Android que funciona sin internet: vistas de mes, semana, día y agenda, eventos que se repiten, recordatorios, festivos de España y widgets. Sin anuncios, sin cuentas y con tus datos solo en tu móvil.">
+  <meta name="theme-color" content="#F8F3EA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1D1915" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://rupnardev.github.io/mi-agenda/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mi Agenda">
+  <meta property="og:title" content="Mi Agenda — Tu calendario, solo en tu móvil">
+  <meta property="og:description" content="Calendario para Android sin internet, sin anuncios y sin cuentas. Mes, semana, día y agenda, recordatorios y festivos de España.">
+  <meta property="og:url" content="https://rupnardev.github.io/mi-agenda/">
+  <meta property="og:image" content="https://rupnardev.github.io/mi-agenda/assets/img/capturas/01-mes.webp">
+  <meta property="og:locale" content="es_ES">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="assets/img/icono.svg">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/fraunces.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="assets/css/agenda.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Mi Agenda",
+    "operatingSystem": "Android 8.0+",
+    "applicationCategory": "ProductivityApplication",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+    "url": "https://rupnardev.github.io/mi-agenda/",
+    "inLanguage": "es",
+    "author": { "@type": "Person", "name": "RupnarDev", "url": "https://rupnardev.github.io/" }
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/img/icono.svg" alt="" width="40" height="40">Mi Agenda</a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#que-hace">Qué hace</a>
+      <a href="#capturas">Capturas</a>
+      <a href="#privacidad">Privacidad</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Presentación -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Tu calendario, <em>solo en tu móvil</em></h1>
+        <p class="lead">Un calendario claro y tranquilo, como una agenda de papel: mes, semana, día y agenda, eventos que se repiten, recordatorios y los festivos de España. Funciona sin internet.</p>
+        <div class="cta">
+          <span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Próximamente en Google Play</span>
+          <a class="btn btn-outline" href="#que-hace">Ver qué hace</a>
+        </div>
+        <p class="meta">Gratis · Sin anuncios · Sin registro · Sin internet · Android</p>
+      </div>
+      <div class="hero-phones">
+        <div class="phone"><img src="assets/img/capturas/01-mes-sm.webp" width="540" height="1170" alt="Vista Mes de diciembre de 2026 con los eventos de cada día en colores y, debajo, los del miércoles 9" fetchpriority="high"></div>
+        <div class="phone"><img src="assets/img/capturas/02-semana-sm.webp" width="540" height="1170" alt="Vista Semana del 7 al 13 de diciembre con los eventos como bloques por horas"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Funciones -->
+  <section id="que-hace">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="label">Qué hace</span>
+        <h2>Todo lo que esperas de un calendario, sin nada que sobre</h2>
+        <p>Sin cuentas ni sincronización: abres la app y empiezas a apuntar.</p>
+      </div>
+      <div class="features">
+        <article class="card feature">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+          <h3>Cuatro vistas</h3>
+          <p>Mes, Semana, Día y Agenda. Desliza para pasar de mes, de semana o de día, o salta a cualquier fecha tocando el título.</p>
+        </article>
+        <article class="card feature">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2l3 3-3 3M4 11V9a4 4 0 0 1 4-4h12M7 22l-3-3 3-3M20 13v2a4 4 0 0 1-4 4H4"/></svg></div>
+          <h3>Eventos que se repiten</h3>
+          <p>Cada día, cada semana, cada mes, cada año o a tu medida. Puedes cambiar una sola repetición o todas.</p>
+        </article>
+        <article class="card feature">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></div>
+          <h3>Recordatorios</h3>
+          <p>Uno o varios por evento: a la hora, 15 minutos antes, un día antes… Desde la notificación puedes posponerlo 10 minutos o abrir el evento.</p>
+        </article>
+        <article class="card feature">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="8" r="2.5"/><circle cx="17" cy="8" r="2.5"/><circle cx="7" cy="16" r="2.5"/><circle cx="17" cy="16" r="2.5"/></svg></div>
+          <h3>Calendarios y colores</h3>
+          <p>Separa lo personal, el trabajo o los cumpleaños, y dale a cada evento uno de los 12 colores. Muestra u oculta cada calendario con un toque.</p>
+        </article>
+        <article class="card feature">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V4M4 4h12l-2 4 2 4H4"/></svg></div>
+          <h3>Festivos de España</h3>
+          <p>Los festivos nacionales ya vienen incluidos en la app, sin descargar nada.</p>
+        </article>
+        <article class="card feature botiquin">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 7h13A2.5 2.5 0 0 1 21 9.5v8a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5v-8A2.5 2.5 0 0 1 5.5 7zM9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M12 10.5v6M9 13.5h6"/></svg></div>
+          <h3>Con Mi botiquín</h3>
+          <p>Si usas <a href="../mi-botiquin/">Mi botiquín</a>, tus citas médicas aparecen en verde en el calendario, solo para verlas. Y, si quieres, también tus tomas de medicamentos.</p>
+        </article>
+        <article class="card feature">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="18" height="8" rx="2"/></svg></div>
+          <h3>Widgets</h3>
+          <p>En la pantalla de inicio: lo de hoy y mañana, o el mes entero. Tocando un día se abre la app en ese día.</p>
+        </article>
+        <article class="card feature">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></div>
+          <h3>Búsqueda</h3>
+          <p>Encuentra cualquier evento por su título, su lugar o sus notas, sin preocuparte de tildes ni mayúsculas.</p>
+        </article>
+        <article class="card feature">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></div>
+          <h3>Copia de seguridad</h3>
+          <p>Exporta tus eventos a un archivo .ics, donde tú elijas, e impórtalos en otro móvil. El formato .ics lo entienden casi todos los calendarios.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recorrido -->
+  <section aria-label="Recorrido por la app">
+    <div class="wrap tour">
+      <div class="step">
+        <div class="shots">
+          <div class="phone"><img src="assets/img/capturas/03-dia-sm.webp" width="540" height="1170" loading="lazy" alt="Vista Día del miércoles 9 de diciembre con tres eventos, su hora y su lugar, y la línea de la hora actual"></div>
+          <div class="phone"><img src="assets/img/capturas/04-agenda-sm.webp" width="540" height="1170" loading="lazy" alt="Vista Agenda: lista de los próximos días con sus eventos y horas"></div>
+        </div>
+        <div>
+          <span class="label">El día a día</span>
+          <h3>Lo que tienes hoy, de un vistazo</h3>
+          <ul>
+            <li>La vista Día muestra cada evento con su hora y su lugar, y una línea marca la hora actual.</li>
+            <li>La Agenda es una lista de los próximos días: perfecta para ver la semana que viene.</li>
+            <li>El botón con el número de hoy te devuelve a hoy desde cualquier fecha.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="step">
+        <div class="shots">
+          <div class="phone"><img src="assets/img/capturas/05-evento-sm.webp" width="540" height="1170" loading="lazy" alt="Edición del evento Comida con Lucía: fecha y hora, sin repetición, recordatorio 15 minutos antes, calendario Personal en color coral y lugar"></div>
+        </div>
+        <div>
+          <span class="label">Eventos</span>
+          <h3>Apuntar algo lleva unos segundos</h3>
+          <ul>
+            <li>Título, día y hora. Todo lo demás es opcional: lugar, notas, repetición y recordatorios.</li>
+            <li>Eventos de todo el día y de varios días, como unas vacaciones.</li>
+            <li>Mantén pulsado un día del mes para crear un evento en esa fecha.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="step botiquin">
+        <div class="shots">
+          <div class="phone"><img src="assets/img/capturas/06-calendarios-sm.webp" width="540" height="1170" loading="lazy" alt="Pantalla Calendarios: Personal, Trabajo y Cumpleaños, los festivos de España y la sección de Mi botiquín de solo lectura"></div>
+          <div class="phone"><img src="assets/img/capturas/07-oscuro-sm.webp" width="540" height="1170" loading="lazy" alt="Vista Mes en modo oscuro con el jueves 10 seleccionado: dentista, una cita de pediatra de Mi botiquín en verde con candado y natación"></div>
+        </div>
+        <div>
+          <span class="label">Mi botiquín</span>
+          <h3>Tus citas médicas, también en el calendario</h3>
+          <ul>
+            <li>Las citas que apuntas en Mi botiquín aparecen en verde, con un candado: se ven, pero se cambian en Mi botiquín.</li>
+            <li>Las tomas de medicamentos pueden mostrarse como un icono discreto en cada día.</li>
+            <li>Mi Agenda no copia esos datos ni da avisos de ellos: los avisos los sigue dando Mi botiquín.</li>
+            <li>Si no tienes Mi botiquín, esta parte simplemente no aparece.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galería -->
+  <section id="capturas">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="label">Capturas</span>
+        <h2>Así es Mi Agenda</h2>
+        <p>Pulsa una captura para verla en grande.</p>
+      </div>
+      <div class="gallery">
+        <figure><div class="phone"><button type="button" data-full="assets/img/capturas/01-mes.webp"><img src="assets/img/capturas/01-mes-sm.webp" width="540" height="1170" loading="lazy" alt="Vista Mes"></button></div><figcaption>Mes</figcaption></figure>
+        <figure><div class="phone"><button type="button" data-full="assets/img/capturas/02-semana.webp"><img src="assets/img/capturas/02-semana-sm.webp" width="540" height="1170" loading="lazy" alt="Vista Semana"></button></div><figcaption>Semana</figcaption></figure>
+        <figure><div class="phone"><button type="button" data-full="assets/img/capturas/03-dia.webp"><img src="assets/img/capturas/03-dia-sm.webp" width="540" height="1170" loading="lazy" alt="Vista Día"></button></div><figcaption>Día</figcaption></figure>
+        <figure><div class="phone"><button type="button" data-full="assets/img/capturas/04-agenda.webp"><img src="assets/img/capturas/04-agenda-sm.webp" width="540" height="1170" loading="lazy" alt="Vista Agenda"></button></div><figcaption>Agenda</figcaption></figure>
+        <figure><div class="phone"><button type="button" data-full="assets/img/capturas/05-evento.webp"><img src="assets/img/capturas/05-evento-sm.webp" width="540" height="1170" loading="lazy" alt="Editar un evento"></button></div><figcaption>Editar un evento</figcaption></figure>
+        <figure><div class="phone"><button type="button" data-full="assets/img/capturas/06-calendarios.webp"><img src="assets/img/capturas/06-calendarios-sm.webp" width="540" height="1170" loading="lazy" alt="Calendarios"></button></div><figcaption>Calendarios</figcaption></figure>
+        <figure><div class="phone"><button type="button" data-full="assets/img/capturas/07-oscuro.webp"><img src="assets/img/capturas/07-oscuro-sm.webp" width="540" height="1170" loading="lazy" alt="Modo oscuro"></button></div><figcaption>Modo oscuro</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Privacidad -->
+  <section id="privacidad">
+    <div class="wrap two">
+      <div class="notice notice-soft">
+        <h2>Tus eventos no salen de tu móvil</h2>
+        <p>Mi Agenda no se conecta a internet: no tiene cuentas, ni servidores, ni anuncios, ni analítica. Tampoco hace copias automáticas en la nube.</p>
+        <p>Si quieres una copia, la haces tú, en un archivo que guardas donde elijas.</p>
+        <p><a href="privacidad.html">Lee la política de privacidad</a></p>
+      </div>
+      <div class="notice notice-botiquin">
+        <h2>Mi botiquín, solo para ver</h2>
+        <p>Si tienes Mi botiquín, Mi Agenda puede mostrar tus citas y tus tomas. Las lee dentro del propio móvil, sin copiarlas, y no puede cambiarlas ni borrarlas.</p>
+        <p>Puedes desactivarlo cuando quieras en Calendarios.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Preguntas -->
+  <section id="preguntas">
+    <div class="narrow">
+      <div class="section-head">
+        <span class="label">Preguntas frecuentes</span>
+        <h2>Dudas habituales</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>¿Es gratis?</summary>
+          <p>Sí. Sin anuncios, sin suscripciones y sin funciones de pago.</p>
+        </details>
+        <details>
+          <summary>¿Necesito una cuenta?</summary>
+          <p>No. No hay cuentas ni registro: la abres y empiezas a usarla.</p>
+        </details>
+        <details>
+          <summary>¿Se sincroniza con Google Calendar?</summary>
+          <p>No. Mi Agenda no se conecta a internet ni lee los calendarios del móvil: tus eventos están solo en la app. Si vienes de otro calendario, puedes importar sus eventos con un archivo .ics.</p>
+        </details>
+        <details>
+          <summary>¿Qué pasa si cambio de móvil?</summary>
+          <p>Desde Ajustes, exporta tus eventos a un archivo .ics (por ejemplo, en tu Google Drive) y, en el móvil nuevo, impórtalo. La app no hace copias automáticas en la nube.</p>
+        </details>
+        <details>
+          <summary>¿Los recordatorios son fiables?</summary>
+          <p>Usan las alarmas del propio móvil, así que suenan aunque no tengas conexión. Dependen de los permisos y del ahorro de batería: si Android no deja usar alarmas exactas, Ajustes te avisa y te lleva a activarlas.</p>
+        </details>
+        <details>
+          <summary>¿Necesito Mi botiquín?</summary>
+          <p>No. Mi Agenda funciona igual sin ella. Si la tienes instalada, puedes ver además tus citas médicas y tus tomas en el calendario.</p>
+        </details>
+        <details>
+          <summary>¿Qué festivos incluye?</summary>
+          <p>De momento, los festivos nacionales de España.</p>
+        </details>
+        <details>
+          <summary>¿Cuándo estará disponible?</summary>
+          <p>Pronto en Google Play, para Android 8.0 o superior. No hay versión para iPhone.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p><strong>Mi Agenda</strong> · © 2026 <a href="../">RupnarDev</a></p>
+      <p>Las capturas muestran datos de ejemplo inventados.</p>
+      <p>Tipografías Fraunces e Inter (SIL Open Font License).</p>
+    </div>
+    <nav aria-label="Pie de página">
+      <a href="privacidad.html">Privacidad</a>
+      <a href="mailto:rupnardev@gmail.com">Contacto</a>
+      <a href="../mi-botiquin/">Mi botiquín</a>
+      <a href="../">Más apps de RupnarDev</a>
+    </nav>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Captura ampliada">
+  <button class="lb-btn lb-close" type="button" aria-label="Cerrar">×</button>
+  <button class="lb-btn lb-prev" type="button" aria-label="Anterior">‹</button>
+  <img alt="">
+  <p></p>
+  <button class="lb-btn lb-next" type="button" aria-label="Siguiente">›</button>
+</div>
+
+<script src="assets/js/agenda.js" defer></script>
+</body>
+</html>

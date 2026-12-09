@@ -161,6 +161,14 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--focus); outline
   .app-botiquin .kind { color: #9fdccd; }
 }
 
+.app-agenda .app-head { background: #f8f3ea; color: #2b2420; }
+.app-agenda .kind { color: #8f3c1e; }
+.app-agenda .btn-main { background: #b5532e; color: #fff; }
+@media (prefers-color-scheme: dark) {
+  .app-agenda .app-head { background: #26211c; color: #efe7da; }
+  .app-agenda .kind { color: #e89b7a; }
+}
+
 /* Principios */
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
 .idea { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 22px; }
